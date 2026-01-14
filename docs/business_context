@@ -1,0 +1,21 @@
+# Business Context
+
+## 🎯 The Problem
+Netflix is experiencing customer churn affecting revenue and growth. Understanding why users leave and predicting who might leave next is critical for retention strategies.
+
+## 💼 Business Impact
+- **Revenue Loss**: Each lost customer means lost subscription revenue
+- **Growth Stagnation**: High churn rates limit business growth
+- **Competitive Pressure**: Other streaming services are competing for the same customers
+
+## 📈 Business Objectives
+1. **Identify** at-risk customers before they churn
+2. **Understand** patterns leading to churn
+3. **Create** targeted retention campaigns
+4. **Improve** customer lifetime value
+
+## 🎯 Key Questions to Answer
+- Which customer segments have the highest churn risk?
+- What behaviors indicate potential churn?
+- How do subscription plans affect retention?
+- What geographic trends exist in churn behavior?

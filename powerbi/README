@@ -1,0 +1,13 @@
+# Power BI Dashboard Documentation
+
+## Dashboard Components
+1. **Churn Risk Overview** - Total at-risk customers
+2. **Subscription Analysis** - Plan-wise churn distribution
+3. **Watch Time Patterns** - Engagement vs churn correlation
+4. **Geographic Insights** - Country-level churn heatmap
+
+## Data Source
+- PostgreSQL database: `netflix_churn.customers`
+- Connection: localhost:5432
+- Last refresh: [5-12-2025]
+                                                                            
